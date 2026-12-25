@@ -1,13 +1,13 @@
 {
-  "datos_hasta": "2026-12-24",
+  "datos_hasta": "2026-12-25",
   "por_sensor": {
     "MODIS": "2026-12-24",
     "NOAA-20": "2026-12-24",
-    "NOAA-21": "2026-12-24",
+    "NOAA-21": "2026-12-25",
     "S-NPP": "2026-11-02"
   },
-  "focos_recientes": 790,
-  "focos_agregados_hoy": 0,
-  "actualizado": "2026-12-25T03:12:19Z",
+  "focos_recientes": 791,
+  "focos_agregados_hoy": 1,
+  "actualizado": "2026-12-25T11:24:23Z",
   "sin_respuesta": []
 }
