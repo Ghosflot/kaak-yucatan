@@ -53,8 +53,8 @@
         "en": "graficas/validacion-salto-2012-en.png"
       },
       "huella_grafica": {
-        "es": "sha256:869ff19740ac7b5481a0e858e572621b4248cbe709c76306cc46a363ca8ac404",
-        "en": "sha256:f5ed306ce6048f01b01dc039b1991280e9f9436f13bce9ed3377a5152712fd41"
+        "es": "sha256:05943f2a7ad829bfe9a257f98ab4ab907134b1d28b296c0a5d9e6da8fc0a9313",
+        "en": "sha256:25bb849275bfe39da5bad9652d93f54b78ecd2e0bd9250cf9743123f05946168"
       },
       "metricas": {
         "peninsula": {
@@ -380,8 +380,8 @@
         "en": "graficas/validacion-aqua-2021-2025-en.png"
       },
       "huella_grafica": {
-        "es": "sha256:21e4a09a5a3d9b23c6867f4600ab0d2b0d07213f646ab92e28f541ec4a4d2d47",
-        "en": "sha256:f652fd9d5736421ad977ca431c5a6dcb7a628cb832d6036e6bd285d378497494"
+        "es": "sha256:3d88319f54a65818c8f3c77184352958bc74edeebf03d908e8f0dcef41f7217e",
+        "en": "sha256:f703b31c7f0eec546ee58bb62c4d25defb49edb2bb9dc5003a9f0e90fea8818e"
       },
       "metricas": {
         "wape_zona_epoca": 0.11254543765114507,
@@ -562,8 +562,8 @@
         "en": "graficas/validacion-conafor-en.png"
       },
       "huella_grafica": {
-        "es": "sha256:c91a25362b80ffdf6e441adeab2c23584677f68497d185f872962bfd6881bf01",
-        "en": "sha256:5399c7074d9e57b6c77c35544fb8c4b8f661545c07832016a1f2580ca0ba455f"
+        "es": "sha256:be278453e99e0c340ce2850b6380a445a1c994c6c9724ffd1c163ae318afcb4a",
+        "en": "sha256:a8df7750af143eeb85d294acab2227447cee1f4719bbdcb33d1b1d3f39c8b5ad"
       },
       "metricas": {
         "incendios": 1222,
@@ -676,8 +676,8 @@
         "en": "graficas/validacion-viirs-en.png"
       },
       "huella_grafica": {
-        "es": "sha256:c4a872f14bbe5c0ecf822648efab843a30edc0b5ce2a44cb13535b7d766618e1",
-        "en": "sha256:1321856a419031ee7e124c880be1f5446944aab0ee1df7477edb5136bd4a0695"
+        "es": "sha256:3f4938be74edc9ba555664160e7defe5d3b44cae671098adba99858c5e8411da",
+        "en": "sha256:91b5b7eff30e3b052d07ba3d8a71c637fc5a13a40ddb94c8043a5b12095a3f8a"
       },
       "metricas": {
         "NOAA-20": {
